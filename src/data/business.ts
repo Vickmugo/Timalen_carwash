@@ -123,6 +123,11 @@ export const contactNumbers = [
     display: "+254 727 412244",
     whatsapp: "254727412244",
   },
+  {
+    label: "WhatsApp 3", // Or "Support" / "Bookings" depending on what prints on your UI/receipts
+    display: "+254 727 420284",
+    whatsapp: "254727420284",
+  },
 ] as const;
 
 /** The number to try first. */
